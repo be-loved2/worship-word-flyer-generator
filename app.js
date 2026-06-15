@@ -63,7 +63,7 @@ const NAME = {
 
 // ── TEMPLATE IMAGE ────────────────────────────────────────────────────────
 const templateImg = new Image();
-templateImg.src   = 'assets/new-wine-template.png';
+templateImg.src   = 'new-wine-template.png';
 
 templateImg.onerror = () => {
   console.error('[FlyerGen] Could not load template image. Make sure assets/new-wine-template.png exists.');
