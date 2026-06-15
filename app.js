@@ -45,14 +45,14 @@ let isGenerating = false;
 // PHOTO CIRCLE — the gold ring frame
 const PHOTO = {
   cx:     538,   // circle centre X
-  cy:     660,   // circle centre Y  (tuned visually)
-  radius: 400,   // inner radius of the ring (excluding ring border)
+  cy:     600,   // circle centre Y  (tuned visually)
+  radius: 300,   // inner radius of the ring (excluding ring border)
 };
 
 // NAME TEXT — baseline Y, horizontally centred
 const NAME = {
   x:       540,   // canvas horizontal centre
-  yBase:   1220,   // baseline Y of the name line
+  yBase:   1020,   // baseline Y of the name line
   maxWidth: 900,  // max allowed text width before shrinking
   fontSize: 42,   // default font size (px)
   minSize:  22,   // never go below this
